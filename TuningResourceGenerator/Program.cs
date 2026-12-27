@@ -253,7 +253,7 @@ namespace Destrospean.TuningResourceGenerator
                                 case Code.Ldc_I4_8:
                                     initialValue = 8;
                                     break;
-                                }
+                            }
                         }
                         if (instructions[instructions.Count - 1].OpCode.Code.ToString().StartsWith("Conv"))
                         {
