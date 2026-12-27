@@ -128,10 +128,7 @@ namespace Destrospean.TuningResourceGenerator
                         var instance = FNV64.GetHash(instanceName);
 
                         // Set the name of the tuning _XML resource
-                        if (nameMapResource.ContainsKey(instance))
-                        {
-                            nameMapResource.Remove(instance);
-                        }
+                        nameMapResource.Remove(instance);
                         nameMapResource.Add(instance, instanceName);
 
                         // Check if any _XML resource with that instance already exists and replace it with the XML stream if so, otherwise add a new one with said XML stream
